@@ -24,17 +24,16 @@ test.describe('Reset password flow', () => {
 
 
         //asserting button is disable until both fields are filled
-        await expect(confirmPassword).toBeDisabled
-
+        await expect(confirmPasswordButton).toBeDisabled()
         await newPasswordField.fill('Password')
 
         //asserting both fields need to be filled
-        await expect(confirmPassword).toBeDisabled
+        await expect(confirmPasswordButton).toBeDisabled()
 
         await confirmPassword.fill('Password')
 
         //Asserting that button is active after both fields are filled
-        await expect(confirmPasswordButton).toBeEnabled
+        await expect(confirmPasswordButton).toBeEnabled()
 
 
         await confirmPasswordButton.click()

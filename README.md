@@ -46,7 +46,7 @@ playwright-ui-automation/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/AMoguel/playwright-ui-automation
    cd playwright-ui-automation
    ```
 

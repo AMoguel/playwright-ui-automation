@@ -44,11 +44,12 @@ playwright-ui-automation/
 
 ## Getting Started
 
-1. **Clone the repository:**
+1. 1. **Clone the repository:**
    ```bash
    git clone https://github.com
    cd playwright-ui-automation
    ```
+
 
 2. **Install dependencies:**
    ```bash
@@ -100,7 +101,7 @@ playwright-ui-automation/
 
 * [x] **Forms:** Form Layouts (Inline Form, Using the Grid, Basic Form, Form Without Labels)
 * [ ] **Forms:** Remaining Form Layouts & Datepicker components
-* [ ] **Auth:** Login, Register, Request Password, and Reset Password validation flows
+* [x] **Auth:** Login, Register, Request Password, and Reset Password validation flows
 * [ ] **Modal & Overlays:** Dialogs, Windows, Popovers, Toastr notifications, and Tooltips
 * [ ] **Tables & Data:** Smart Table CRUD operations and Tree Grid filtering
 * [ ] **Architecture:** Refactoring repeated page interactions into a Page Object Model (POM)

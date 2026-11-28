@@ -44,7 +44,7 @@ playwright-ui-automation/
 
 ## Getting Started
 
-1. 1. **Clone the repository:**
+1. **Clone the repository:**
    ```bash
    git clone https://github.com
    cd playwright-ui-automation

@@ -26,7 +26,7 @@ playwright-ui-automation/
 ├── tests/
 │   ├── forms/                    # Form component & layout regression specs
 │   │   └── form-layouts.spec.ts
-│   └── auth/                     # Authentication & validation specs (in progress)
+│   └── auth/                     # Authentication & validation specs
 ├── playwright.config.ts          # Playwright browser, timeout & reporting config
 ├── package.json                  # Project dependencies & scripts
 ├── tsconfig.json                 # TypeScript compiler configuration
